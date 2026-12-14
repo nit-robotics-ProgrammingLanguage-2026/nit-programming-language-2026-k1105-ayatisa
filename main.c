@@ -40,6 +40,6 @@ int main(void)
         printf("%s %d\n", top_name, max_score);
     }
 
-    fclose(fp);
+    fclose(fp);  
     return 0;
 }
